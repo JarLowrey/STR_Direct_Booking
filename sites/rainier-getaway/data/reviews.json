@@ -1,10 +1,18 @@
 {
   "listingId": "1501508351751467254",
   "listingUrl": "https://www.airbnb.com/rooms/1501508351751467254?modal=REVIEWS",
-  "fetchedAt": "2026-11-01T21:02:08.086Z",
+  "fetchedAt": "2026-12-02T14:27:59.723Z",
   "rating": 4.92,
-  "count": 24,
+  "count": 25,
   "reviews": [
+    {
+      "id": "1830014154138567618",
+      "rating": 5,
+      "date": "11/2026",
+      "text": "We had a wonderful stay! We love the area and got to explore, but also enjoyed our time indoor thanks to all the amenities this place offers. Definitely recommend it!",
+      "hostResponse": null,
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1830014154138567618&review_page_entrypoint=show_more"
+    },
     {
       "id": "1794326446560513746",
       "rating": 3,
@@ -91,17 +99,6 @@
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1748109299257442811&review_page_entrypoint=show_more"
     },
     {
-      "id": "1749599677080051988",
-      "rating": 5,
-      "date": "8/2026",
-      "text": "Great launching pad for Rainier activities. Lovely place with exposed wood and frontier-cabin vibe also stocked with fun activities.",
-      "hostResponse": {
-        "text": "Thank you! We're thrilled you enjoyed the cabin vibe and the activities after exploring Mt. Rainier.",
-        "date": "8/2026"
-      },
-      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1749599677080051988&review_page_entrypoint=show_more"
-    },
-    {
       "id": "1742122285480667088",
       "rating": 5,
       "date": "7/2026",
@@ -111,6 +108,17 @@
         "date": "8/2026"
       },
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1742122285480667088&review_page_entrypoint=show_more"
+    },
+    {
+      "id": "1749599677080051988",
+      "rating": 5,
+      "date": "8/2026",
+      "text": "Great launching pad for Rainier activities. Lovely place with exposed wood and frontier-cabin vibe also stocked with fun activities.",
+      "hostResponse": {
+        "text": "Thank you! We're thrilled you enjoyed the cabin vibe and the activities after exploring Mt. Rainier.",
+        "date": "8/2026"
+      },
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1749599677080051988&review_page_entrypoint=show_more"
     },
     {
       "id": "1738617411181948923",
@@ -124,17 +132,6 @@
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1738617411181948923&review_page_entrypoint=show_more"
     },
     {
-      "id": "1731338204821517021",
-      "rating": 5,
-      "date": "7/2026",
-      "text": "Thank you for having us.",
-      "hostResponse": {
-        "text": "Thank you for being great guests, it was great hosting you!",
-        "date": "7/2026"
-      },
-      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1731338204821517021&review_page_entrypoint=show_more"
-    },
-    {
       "id": "1727066285902664519",
       "rating": 5,
       "date": "7/2026",
@@ -144,17 +141,6 @@
         "date": "7/2026"
       },
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1727066285902664519&review_page_entrypoint=show_more"
-    },
-    {
-      "id": "1733662168814876299",
-      "rating": 5,
-      "date": "7/2026",
-      "text": "Excellent place to stay",
-      "hostResponse": {
-        "text": "Thank you! We're thrilled you had an excellent stay.",
-        "date": "7/2026"
-      },
-      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1733662168814876299&review_page_entrypoint=show_more"
     },
     {
       "id": "1723503707454944677",
@@ -179,6 +165,28 @@
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1718340696959929298&review_page_entrypoint=show_more"
     },
     {
+      "id": "1733662168814876299",
+      "rating": 5,
+      "date": "7/2026",
+      "text": "Excellent place to stay",
+      "hostResponse": {
+        "text": "Thank you! We're thrilled you had an excellent stay.",
+        "date": "7/2026"
+      },
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1733662168814876299&review_page_entrypoint=show_more"
+    },
+    {
+      "id": "1731338204821517021",
+      "rating": 5,
+      "date": "7/2026",
+      "text": "Thank you for having us.",
+      "hostResponse": {
+        "text": "Thank you for being great guests, it was great hosting you!",
+        "date": "7/2026"
+      },
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1731338204821517021&review_page_entrypoint=show_more"
+    },
+    {
       "id": "1713355307402507930",
       "rating": 5,
       "date": "6/2026",
@@ -199,17 +207,6 @@
         "date": "7/2026"
       },
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1711841825285027538&review_page_entrypoint=show_more"
-    },
-    {
-      "id": "1706082106692324184",
-      "rating": 5,
-      "date": "6/2026",
-      "text": "We had a lovely time at James’ place. It was perfect for a large family. There were lots of games and amenities and located so close to Mt. Rainier. I would highly recommend this place!",
-      "hostResponse": {
-        "text": "Thank you, Betsy! So glad your large family enjoyed the games and amenities. You're welcome back anytime.",
-        "date": "7/2026"
-      },
-      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1706082106692324184&review_page_entrypoint=show_more"
     },
     {
       "id": "1682809958155795672",
@@ -234,15 +231,15 @@
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1591630279424064866&review_page_entrypoint=show_more"
     },
     {
-      "id": "1586559753039494733",
+      "id": "1706082106692324184",
       "rating": 5,
-      "date": "12/2025",
-      "text": "The place was great ! Super spacious and loved the play room! James was super nice he put a Christmas tree and decorated the house for the holiday!",
+      "date": "6/2026",
+      "text": "We had a lovely time at James’ place. It was perfect for a large family. There were lots of games and amenities and located so close to Mt. Rainier. I would highly recommend this place!",
       "hostResponse": {
-        "text": "Thank you, Laura! We're happy the playroom and holiday decorations helped make your Christmas stay memorable.",
+        "text": "Thank you, Betsy! So glad your large family enjoyed the games and amenities. You're welcome back anytime.",
         "date": "7/2026"
       },
-      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1586559753039494733&review_page_entrypoint=show_more"
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1706082106692324184&review_page_entrypoint=show_more"
     },
     {
       "id": "1576324852510565896",
@@ -254,6 +251,17 @@
         "date": "7/2026"
       },
       "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1576324852510565896&review_page_entrypoint=show_more"
+    },
+    {
+      "id": "1586559753039494733",
+      "rating": 5,
+      "date": "12/2025",
+      "text": "The place was great ! Super spacious and loved the play room! James was super nice he put a Christmas tree and decorated the house for the holiday!",
+      "hostResponse": {
+        "text": "Thank you, Laura! We're happy the playroom and holiday decorations helped make your Christmas stay memorable.",
+        "date": "7/2026"
+      },
+      "url": "https://www.airbnb.com/rooms/1501508351751467254/reviews?scroll_to_review=1586559753039494733&review_page_entrypoint=show_more"
     },
     {
       "id": "1565438536998282323",
