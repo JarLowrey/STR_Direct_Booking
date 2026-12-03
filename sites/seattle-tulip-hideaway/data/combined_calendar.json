@@ -1,8 +1,8 @@
 {
   "bookings": [
     {
-      "checkIn": "2026-12-01",
-      "checkOut": "2026-12-02"
+      "checkIn": "2026-12-02",
+      "checkOut": "2026-12-03"
     },
     {
       "checkIn": "2026-12-20",
